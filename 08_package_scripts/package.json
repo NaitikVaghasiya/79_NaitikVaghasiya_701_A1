@@ -1,0 +1,16 @@
+{
+  "name": "task-8-scripts-demo",
+  "version": "1.0.0",
+  "description": "Demonstration of package.json scripts",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test.js",
+    "dev": "node --watch server.js",
+    "lint": "node lint.js",
+    "clean": "node clean.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}

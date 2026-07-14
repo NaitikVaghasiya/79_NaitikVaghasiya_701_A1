@@ -1,0 +1,27 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 50px;
+    background-color: #fafafa;
+}
+
+.box {
+    border: 1px solid #999;
+    background-color: #fff;
+    padding: 30px;
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+h1 {
+    color: #333;
+}
+
+#status {
+    font-weight: bold;
+    color: green;
+}
+
+button {
+    margin-top: 15px;
+    padding: 8px 12px;
+}

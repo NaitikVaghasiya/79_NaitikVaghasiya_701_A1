@@ -1,0 +1,2 @@
+Student: naitik
+Average: 62.5

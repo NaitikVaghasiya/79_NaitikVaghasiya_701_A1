@@ -1,0 +1,18 @@
+
+==================================================
+              ACADEMIC REPORT CARD                
+==================================================
+Student Name : Naitik Vaghasiya
+Roll Number  : 79
+Division     : A1
+Student ID   : STU-2026-079
+--------------------------------------------------
+Subject Wise Marks:
+  - Node.js : 85
+  - Python  : 90
+  - Java    : 78
+--------------------------------------------------
+Total Score  : 253 / 300
+Average      : 84.33%
+Final Grade  : A+ (Excellent)
+==================================================

@@ -1,0 +1,22 @@
+{
+  "name": "79_naitik_vaghasiya_701_a1",
+  "version": "1.0.0",
+  "description": "Node.js Assignment 1",
+  "main": "index.js",
+  "scripts": {
+    "start": "node 08_package_scripts/server.js",
+    "test": "node 08_package_scripts/test.js",
+    "dev": "node --watch 08_package_scripts/server.js",
+    "lint": "node 08_package_scripts/lint.js",
+    "clean": "node 08_package_scripts/clean.js"
+  },
+  "dependencies": {
+    "adm-zip": "^0.5.12",
+    "docx": "^9.7.1",
+    "express": "^4.22.2",
+    "pdfkit": "^0.15.0",
+    "puppeteer": "^22.12.1"
+  },
+  "author": "Naitik Vaghasiya",
+  "license": "ISC"
+}
